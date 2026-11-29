@@ -1,0 +1,7 @@
+{"hook": "Pick a card 🔮\nhow will you meet your soulmate?",
+ "cards": [
+  {"title": "THE FRIEND", "emoji": "🤝", "message": "someone already in your circle — look twice at a familiar face 👀"},
+  {"title": "THE STRANGER", "emoji": "✈️", "message": "a chance meeting far from home — a trip, a new place, a new city"},
+  {"title": "THE RETURN", "emoji": "🔁", "message": "someone from your past finds their way back to you 💌"}],
+ "cta": "Want to see their FACE? Comment CARD and we'll message you the link",
+ "music": "dreamy", "seed": 3}
