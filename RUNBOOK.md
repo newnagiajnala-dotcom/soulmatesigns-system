@@ -3,6 +3,11 @@
 Every scheduled run follows these steps exactly. Owner: Malkiat. He approved automatic publishing of
 reels made by this system to @soulmatesigns.daily (max 2 per day), following the rules below.
 
+## IG REELS NOW POSTED FROM THE VPS BROWSER (owner 1 Dec 2026: "use vps")
+From 1 Dec the daily Instagram REEL is uploaded through Meta Business Suite in the VPS Chrome (reels_composer, Post to = soulmatesigns.daily only)
+together with the 20:30 IST Facebook reel task. So the autopilot REEL run (9:42 ET) must NOT post the reel to Instagram via the API
+(that would double-post) — log "IG reel → VPS browser" and stop. Carousel / photo / story runs are unchanged.
+
 ## IG REEL FIRST — NO FALSE 24h PAUSE (owner 1 Dec 2026: "why are not posting reels on ig")
 Found 1 Dec: every 11:42 ET photo run got 'Action is blocked' (code 4 / 2207051, 'Application request limit reached') from media_publish
 BUT the photo WAS live each time — and the run still wrote a 24 h data/API_PAUSE_UNTIL, so the next morning's IG REEL (9:42 ET) was skipped
