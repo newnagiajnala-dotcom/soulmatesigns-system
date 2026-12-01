@@ -1,95 +1,98 @@
 {
- "_how": "reel_id -> trigger words. The comment bot DMs the link (via 'Send message' under the comment) to anyone whose comment contains one of the words. Add a row for every new FB reel.",
- "message": "Hi 💖 Here's your soulmate sketch link ✨ https://soulmatesigns.org/sketch?src=fbdm",
- "default_words": [
-  "SKETCH",
-  "LINK"
- ],
- "reels": {
-  "1042932818824060": [
-   "STOP"
+  "_how": "reel_id -> trigger words. The comment bot DMs the link (via 'Send message' under the comment) to anyone whose comment contains one of the words. Add a row for every new FB reel.",
+  "message": "Hi 💖 Here's your soulmate sketch link ✨ https://soulmatesigns.org/sketch?src=fbdm",
+  "default_words": [
+    "SKETCH",
+    "LINK"
   ],
-  "1167614879154087": [
-   "HIM"
-  ],
-  "1670311517929182": [
-   "READY"
-  ],
-  "1808650210253108": [
-   "ARIES"
-  ],
-  "1179677938336346": [
-   "THANKS"
-  ],
-  "1856852292226126": [
-   "YES"
-  ],
-  "1469432247883521": [
-   "PAIR"
-  ],
-  "1095507403510945": [
-   "SKETCH"
-  ],
-  "1568155821999317": [
-   "SCORPIO"
-  ],
-  "1790361265378251": [
-   "SKETCH"
-  ],
-  "29290512067235115": [
-   "SKETCH"
-  ],
-  "1111900781754904": [
-   "LEO"
-  ],
-  "1764293804664362": [
-   "MATCH"
-  ],
-  "1616216463855821": [
-   "SIGN"
-  ],
-  "1081696051561856": [
-   "ME"
-  ],
-  "1482069940653132": [
-   "LOVE"
-  ],
-  "1566923528532777": [
-   "YES"
-  ],
-  "1876210400204839": [
-   "YES",
-   "SKETCH"
-  ],
-  "2338941796644862": [
-   "SKETCH"
-  ],
-  "1130488976440671": [
-   "SKETCH"
-  ],
-  "1831354797898730": [
-   "SKETCH"
-  ],
-  "4290452254432425": [
-   "SKETCH"
-  ],
-  "1439832341044089": [
-   "SKETCH"
-  ],
-  "1605287307589530": [
-   "SKETCH"
-  ],
-  "2194567124812162": [
-   "SKETCH"
-  ],
-  "1148978397709236": [
-   "SKETCH"
-  ],
-  "1600136254752587": [
-   "SKETCH"
-  ],
-  "1454575703550907": [
-   "SKETCH"
-  ]
- }
+  "reels": {
+    "1042932818824060": [
+      "STOP"
+    ],
+    "1167614879154087": [
+      "HIM"
+    ],
+    "1670311517929182": [
+      "READY"
+    ],
+    "1808650210253108": [
+      "ARIES"
+    ],
+    "1179677938336346": [
+      "THANKS"
+    ],
+    "1856852292226126": [
+      "YES"
+    ],
+    "1469432247883521": [
+      "PAIR"
+    ],
+    "1095507403510945": [
+      "SKETCH"
+    ],
+    "1568155821999317": [
+      "SCORPIO"
+    ],
+    "1790361265378251": [
+      "SKETCH"
+    ],
+    "29290512067235115": [
+      "SKETCH"
+    ],
+    "1111900781754904": [
+      "LEO"
+    ],
+    "1764293804664362": [
+      "MATCH"
+    ],
+    "1616216463855821": [
+      "SIGN"
+    ],
+    "1081696051561856": [
+      "ME"
+    ],
+    "1482069940653132": [
+      "LOVE"
+    ],
+    "1566923528532777": [
+      "YES"
+    ],
+    "1876210400204839": [
+      "YES",
+      "SKETCH"
+    ],
+    "2338941796644862": [
+      "SKETCH"
+    ],
+    "1130488976440671": [
+      "SKETCH"
+    ],
+    "1831354797898730": [
+      "SKETCH"
+    ],
+    "4290452254432425": [
+      "SKETCH"
+    ],
+    "1439832341044089": [
+      "SKETCH"
+    ],
+    "1605287307589530": [
+      "SKETCH"
+    ],
+    "2194567124812162": [
+      "SKETCH"
+    ],
+    "1148978397709236": [
+      "SKETCH"
+    ],
+    "1600136254752587": [
+      "SKETCH"
+    ],
+    "1454575703550907": [
+      "SKETCH"
+    ],
+    "1866712787675637": [
+      "CARD"
+    ]
+  }
 }
