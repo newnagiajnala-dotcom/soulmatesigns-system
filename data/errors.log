@@ -228,3 +228,5 @@
 2026-12-01T02:24Z owner asked why no IG reels: false 24h pause loop found (photo publish 'request limit' while post live). Pause file deleted; RUNBOOK rule fixed (IG REEL FIRST).
 2026-12-01T07:42-05:00 tools: higgsfield=yes balance=98.48 run=carousel
 2026-12-01T07:43-05:00 carousel: FB Page carousel posted 1402297082968632_122117896629542532 (chart18, 6 slides, Comment YES, no URL). IG carousel paused per RUNBOOK. Env: system PIL broken -> venv pillow. IG followers=7, FB Page followers=91.
+2026-12-01T09:42-05:00 tools: higgsfield=yes balance=95.88 run=reel
+2026-12-01T09:42-05:00 reel: IG reel → VPS browser (RUNBOOK 1 Dec "use vps"); no API reel posted. IG followers=7.
