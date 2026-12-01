@@ -230,3 +230,5 @@
 2026-12-01T07:43-05:00 carousel: FB Page carousel posted 1402297082968632_122117896629542532 (chart18, 6 slides, Comment YES, no URL). IG carousel paused per RUNBOOK. Env: system PIL broken -> venv pillow. IG followers=7, FB Page followers=91.
 2026-12-01T09:42-05:00 tools: higgsfield=yes balance=95.88 run=reel
 2026-12-01T09:42-05:00 reel: IG reel → VPS browser (RUNBOOK 1 Dec "use vps"); no API reel posted. IG followers=7.
+2026-12-01T11:42-05:00 tools: higgsfield=yes balance=95.88 run=photo
+2026-12-01T11:42-05:00 photo: IG photo published cleanly Dgabx3lDNDm (no block error, no pause) + FB Page photo 1402297082968632_122118038007542532 (chart18, Comment YES, no URL). IG followers=7, FB Page followers=91; 11-30 IG photo DgX3x81jprk 2 views/2 reach/3 likes.
