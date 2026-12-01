@@ -3,6 +3,16 @@
 Every scheduled run follows these steps exactly. Owner: Malkiat. He approved automatic publishing of
 reels made by this system to @soulmatesigns.daily (max 2 per day), following the rules below.
 
+## IG REEL FIRST — NO FALSE 24h PAUSE (owner 1 Dec 2026: "why are not posting reels on ig")
+Found 1 Dec: every 11:42 ET photo run got 'Action is blocked' (code 4 / 2207051, 'Application request limit reached') from media_publish
+BUT the photo WAS live each time — and the run still wrote a 24 h data/API_PAUSE_UNTIL, so the next morning's IG REEL (9:42 ET) was skipped
+27, 28, 29, 30 Nov (last IG reel = 26 Nov). New rules, these override the pause lines below:
+ a) If media_publish returns code 4 / 2207051 but the media id exists / the post is live → it is an APP rate-limit message, NOT an account block:
+    log it, do NOT create data/API_PAUSE_UNTIL, do NOT retry publish (that would double-post).
+ b) Only if the post did NOT go live: write API_PAUSE_UNTIL = now + 6 h (never 24 h), so the next day's 9:42 ET reel is never blocked.
+ c) To cut API calls: never poll container status more than once every 30 s (max 10 polls), and skip the IG part of the PHOTO run (FB Page only)
+    on any day the IG reel run already hit an error. The IG REEL is the priority post of the day.
+
 ## API PAUSE CHECK (every run, first): if data/API_PAUSE_UNTIL exists and its timestamp is in the future, publish NOTHING to INSTAGRAM (no IG API writes) and log "IG paused" to data/errors.log — but STILL publish the FACEBOOK Page part of the slot (carousel / photo post / story on the FB Page via graph.facebook.com), because the block is Instagram-only (owner 20 Nov 2026: "are u posting every thing" — FB must not stop when IG is blocked). Delete the file once the time has passed.
 
 ## Constants
@@ -189,5 +199,5 @@ So ALL THREE daily reels are handwriting reels built with reelgen/check_reel.py 
 ## Safety limits
 - Never more than 3 published reels per calendar day (US Eastern) — owner raised it from 2 to 3 on 7 Nov 2026. Check data/performance.csv first.
   ONE-DAY OWNER EXCEPTION: 2026-11-07 (ET) allows 3 reels = promo 001 (posted), promo 003 (check, posted on owner request) and promo 002 (queued for the 7:41 AM ET slot).
-- If the API returns an error about spam, action blocks or limits: stop, log it, and skip the next 24 h.
+- If the API returns an error about spam, action blocks or limits: stop and log it. Follow 'IG REEL FIRST' at the top (6 h pause only if nothing went live; no pause if the post is live).
 - Never change the bio, follow/like/comment, or DM anyone.
