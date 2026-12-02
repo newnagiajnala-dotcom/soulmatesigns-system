@@ -236,3 +236,5 @@
 2026-12-01T13:43-05:00 story: IG story 18179683648481768 + FB Page story 2136408847006396 (111, today's love message). Env: installed Poppins fonts + venv pillow. IG followers=7, FB Page followers=95.
 2026-12-02T07:42-05:00 tools: higgsfield=yes balance=600 run=carousel
 2026-12-02T07:50-05:00 carousel: FB Page carousel posted 1402297082968632_122118589935542532 (chart14 initials pair, 6 slides, Comment YES, no URL). IG carousel paused per RUNBOOK. Env: system PIL broken -> venv pillow. IG followers=7, FB Page followers=101; 12-01 IG reel DgaQ0Z4ir_e 99 views, 11-30 reel DgY6MXREsNe 133 views, 12-01 IG photo 2 views.
+2026-12-02T09:42-05:00 tools: higgsfield=yes balance=600 run=reel
+2026-12-02T09:42-05:00 reel: IG reel → VPS browser (per RUNBOOK 1 Dec rule; no API publish). No API pause active. IG followers=7.
