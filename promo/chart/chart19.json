@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "cream",
+ "dur": 9,
+ "hook": "LOVE MATCHES FOR\nGEMINI",
+ "sub": "part 5 · find your partner's sign",
+ "footer": "tag your Gemini",
+ "trigger": "GEMINI",
+ "rows": [
+  ["Libra", "soulmate"],
+  ["Aquarius", "mind meld"],
+  ["Aries", "instant spark"],
+  ["Leo", "fun & flirty"],
+  ["Sagittarius", "opposites attract"],
+  ["Gemini", "double trouble"],
+  ["Cancer", "sweet but moody"],
+  ["Taurus", "slow burn"],
+  ["Pisces", "dreamy but confusing"],
+  ["Scorpio", "intense"],
+  ["Virgo", "needs work"],
+  ["Capricorn", "hard match"]
+ ]
+}
