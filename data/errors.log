@@ -243,3 +243,5 @@
 2026-12-03T07:42-05:00 tools: higgsfield=not-checked balance=- run=carousel
 2026-12-03T07:55-05:00 carousel: calendar had no 2026-12-03 entry -> built chart19 (love matches part 5 GEMINI, cream) + added to calendar.json. FB Page carousel posted 1402297082968632_122119108347542532 (6 slides, Comment YES, no URL). IG carousel paused per RUNBOOK. Env: system PIL broken -> venv pillow; git clone was on detached HEAD (pushed HEAD:main). IG followers=7, FB Page followers=107; 12-02 IG photo DgdAlgaHWut 4 views; no IG reel seen on 12-02 (VPS browser task).
 2026-12-03T09:43-05:00 reel: IG reel → VPS browser (per RUNBOOK 1 Dec rule; no API publish). No API pause active. IG followers=7; IG views 12-02 = 17.
+2026-12-03T11:42-05:00 tools: higgsfield=yes balance=600 run=photo
+2026-12-03T11:46-05:00 photo: IG photo published cleanly DgflY0dHcNH (no block error, no pause) + FB Page photo 1402297082968632_122119232157542532 (chart19 love matches Gemini, Comment YES, no URL). IG followers=7, FB Page followers=107; IG views 12-02 = 17.
