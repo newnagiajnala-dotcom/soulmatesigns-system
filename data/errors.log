@@ -251,3 +251,5 @@
 2026-12-04T07:50-05:00 carousel: FB Page carousel 1402297082968632_122119579497542532 (chart20 love matches part 6 CANCER, 6 slides, Comment YES, no URL). IG carousel skipped (paused since 19 Nov). No API pause. Calendar 12-04 was missing -> built chart20 + added. Env: system PIL broken -> venv pillow. IG followers=7, FB Page followers=110; IG views 12-03 = 151.
 2026-12-04T09:42-05:00 tools: higgsfield=yes balance=561 run=reel
 2026-12-04T09:42-05:00 reel: IG reel -> VPS browser (per RUNBOOK 1 Dec; no API reel post). No API pause. IG followers=7.
+2026-12-04T11:42-05:00 tools: higgsfield=yes balance=561 run=photo
+2026-12-04T11:44-05:00 photo: IG photo published cleanly DgiKItwCZ-z (no block error, no pause) + FB Page photo 1402297082968632_122119643859542532 (chart20 love matches Cancer, Comment YES, no URL). IG followers=7, FB Page followers=111; IG views 12-03 = 129; today's VPS IG reel Dgh_lplCuGi = 122 views.
