@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "cream",
+ "dur": 9,
+ "hook": "LOVE MATCHES FOR\nCANCER",
+ "sub": "part 6 · find your partner's sign",
+ "footer": "tag your Cancer",
+ "trigger": "CANCER",
+ "rows": [
+  ["Pisces", "soulmate"],
+  ["Scorpio", "deep connection"],
+  ["Taurus", "safe & cozy"],
+  ["Virgo", "sweet & loyal"],
+  ["Capricorn", "opposites attract"],
+  ["Cancer", "all the feels"],
+  ["Leo", "warm but dramatic"],
+  ["Libra", "lovely but unsure"],
+  ["Gemini", "mixed signals"],
+  ["Sagittarius", "hard to pin down"],
+  ["Aquarius", "needs work"],
+  ["Aries", "hard match"]
+ ]
+}
