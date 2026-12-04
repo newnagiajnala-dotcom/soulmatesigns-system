@@ -249,3 +249,5 @@
 2026-12-03T13:43-05:00 story: IG story 18121456883279001 + FB Page story 2224825851801289 (444, your sign for tonight). No API pause. Env: system PIL broken -> venv pillow; Poppins fonts fetched. Note: no story on 12-02 (no run recorded). IG followers=7, FB Page followers=107; IG views 12-02 = 17.
 2026-12-04T07:42-05:00 tools: higgsfield=yes balance=- run=carousel
 2026-12-04T07:50-05:00 carousel: FB Page carousel 1402297082968632_122119579497542532 (chart20 love matches part 6 CANCER, 6 slides, Comment YES, no URL). IG carousel skipped (paused since 19 Nov). No API pause. Calendar 12-04 was missing -> built chart20 + added. Env: system PIL broken -> venv pillow. IG followers=7, FB Page followers=110; IG views 12-03 = 151.
+2026-12-04T09:42-05:00 tools: higgsfield=yes balance=561 run=reel
+2026-12-04T09:42-05:00 reel: IG reel -> VPS browser (per RUNBOOK 1 Dec; no API reel post). No API pause. IG followers=7.
