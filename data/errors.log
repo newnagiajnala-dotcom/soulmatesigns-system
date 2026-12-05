@@ -257,3 +257,5 @@
 2026-12-04T13:45:46-05:00 story: IG story 18102790310675975 + FB Page story 2260559151548881 (777, 'a message from the universe'). No API pause. Env: Poppins fonts missing -> fetched from google/fonts; venv pillow. IG followers=7, FB Page followers=112; IG views 12-03 = 151.
 2026-12-05T07:42:25-05:00 tools: higgsfield=not-checked balance=- run=carousel
 2026-12-05T07:42:56-05:00 carousel: FB Page carousel 1402297082968632_122120000835542532 (chart22 love matches Leo part 7, 6 slides, Comment YES, no URL). IG carousel skipped (paused per RUNBOOK). No API pause. IG followers=7, FB Page followers=112; IG views 12-04 = 144.
+2026-12-05T09:42:02-05:00 tools: higgsfield=not-checked balance=- run=reel
+2026-12-05T09:42:02-05:00 reel: IG reel -> VPS browser (per RUNBOOK 1 Dec; no API reel post). No API pause. IG followers=7; IG views 12-04 = 144.
