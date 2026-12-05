@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "night",
+ "dur": 9,
+ "hook": "LOVE MATCHES FOR\nLEO",
+ "sub": "part 7 · find your partner's sign",
+ "footer": "tag your Leo",
+ "trigger": "LEO",
+ "rows": [
+  ["Sagittarius", "soulmate"],
+  ["Aries", "pure fire"],
+  ["Libra", "power couple"],
+  ["Gemini", "never boring"],
+  ["Aquarius", "opposites attract"],
+  ["Leo", "royal drama"],
+  ["Cancer", "sweet but moody"],
+  ["Pisces", "dreamy but fragile"],
+  ["Virgo", "needs patience"],
+  ["Capricorn", "hard to impress"],
+  ["Taurus", "stubborn clash"],
+  ["Scorpio", "hard match"]
+ ]
+}
