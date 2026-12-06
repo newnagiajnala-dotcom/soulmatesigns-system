@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "LOVE MATCHES FOR\nVIRGO",
+ "sub": "part 8 · find your partner's sign",
+ "footer": "tag your Virgo",
+ "trigger": "VIRGO",
+ "rows": [
+  ["Taurus", "soulmate"],
+  ["Capricorn", "built to last"],
+  ["Cancer", "safe place"],
+  ["Scorpio", "deep loyalty"],
+  ["Pisces", "opposites attract"],
+  ["Virgo", "perfect planners"],
+  ["Libra", "sweet balance"],
+  ["Leo", "needs patience"],
+  ["Aquarius", "mind games"],
+  ["Aries", "too impulsive"],
+  ["Gemini", "mixed signals"],
+  ["Sagittarius", "hard match"]
+ ]
+}
