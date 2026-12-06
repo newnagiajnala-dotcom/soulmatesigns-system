@@ -263,3 +263,5 @@
 2026-12-05T11:42:22-05:00 photo: IG photo published cleanly Dgku6VPjj4O (no block error, no pause; quota 2/100 before) + FB Page photo 1402297082968632_122120071983542532 (chart22 love matches Leo, Comment YES, no URL). IG followers=7, FB Page followers=112; IG views 12-04 = 144.
 2026-12-05T13:41:55-05:00 tools: higgsfield=not-checked balance=- run=story
 2026-12-05T13:45:28-05:00 story: IG story 18039914912910148 + FB Page story 3102059766793088 (333, today's love message). No API pause. Env: Poppins fonts missing -> fetched from google/fonts. IG followers=7, FB Page followers=113; IG views 12-04 = 144.
+2026-12-06T07:42:00-05:00 tools: higgsfield=not-checked balance=- run=carousel
+2026-12-06T07:50:00-05:00 carousel: calendar had no 2026-12-06 entry -> built chart24 (love matches part 8 VIRGO, blush) + added to calendar.json. FB Page carousel posted 1402297082968632_122120308539542532 (6 slides, Comment YES, no URL). IG carousel paused per RUNBOOK. No API pause. IG followers=7, FB Page followers=115; IG views 12-05 = 173.
