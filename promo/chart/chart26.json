@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "cream",
+ "dur": 9,
+ "hook": "LOVE MATCHES FOR\nLIBRA",
+ "sub": "part 9 · find your partner's sign",
+ "footer": "tag your Libra",
+ "trigger": "LIBRA",
+ "rows": [
+  ["Gemini", "soulmate"],
+  ["Aquarius", "meant to be"],
+  ["Leo", "power couple"],
+  ["Sagittarius", "endless fun"],
+  ["Aries", "opposites attract"],
+  ["Libra", "perfect harmony"],
+  ["Virgo", "sweet balance"],
+  ["Pisces", "dreamy romance"],
+  ["Taurus", "needs patience"],
+  ["Scorpio", "intense mix"],
+  ["Cancer", "mixed signals"],
+  ["Capricorn", "hard match"]
+ ]
+}
