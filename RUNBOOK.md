@@ -3,6 +3,10 @@
 Every scheduled run follows these steps exactly. Owner: Malkiat. He approved automatic publishing of
 reels made by this system to @soulmatesigns.daily (max 2 per day), following the rules below.
 
+## OWNER 8 Dec 2026 00:21 IST: "dont post caraosual post" — NO CAROUSELS AND NO PHOTO POSTS, ANYWHERE
+From 8 Dec 2026 the CAROUSEL run and the PHOTO/AFTERNOON POST run publish NOTHING on Instagram or Facebook: log "carousel/photo off (owner 8 Dec)" and stop.
+(They got 0–3 views each.) Reels (VPS browser tasks) and stories are unchanged. Only the owner can turn carousels/photos back on.
+
 ## IG REELS NOW POSTED FROM THE VPS BROWSER (owner 1 Dec 2026: "use vps")
 From 1 Dec the daily Instagram REEL is uploaded through Meta Business Suite in the VPS Chrome (reels_composer, Post to = soulmatesigns.daily only)
 together with the 20:30 IST Facebook reel task. So the autopilot REEL run (9:42 ET) must NOT post the reel to Instagram via the API
