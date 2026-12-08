@@ -1,0 +1,23 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR INITIAL\n+ THEIR INITIAL",
+ "sub": "part 3 · soulmates or just besties?",
+ "footer": "tag your person",
+ "trigger": "PAIR3",
+ "rows": [
+  ["A + M", "married"],
+  ["C + J", "soulmates"],
+  ["D + R", "besties"],
+  ["E + T", "true love"],
+  ["G + S", "slow burn"],
+  ["H + K", "soulmates"],
+  ["J + L", "meant to be"],
+  ["K + A", "crush forever"],
+  ["L + D", "married"],
+  ["M + J", "besties"],
+  ["N + S", "soulmates"],
+  ["R + C", "true love"]
+ ]
+}
