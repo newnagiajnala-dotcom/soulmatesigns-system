@@ -1,0 +1,24 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR SIGN\n+ HIS SIGN",
+ "sub": "part 3 · marriage, situationship or run?",
+ "footer": "tag your person",
+ "trigger": "HIM3",
+ "split": 620,
+ "rows": [
+  ["Aries + Leo", "marriage"],
+  ["Taurus + Virgo", "marriage"],
+  ["Gemini + Libra", "situationship"],
+  ["Cancer + Scorpio", "marriage"],
+  ["Leo + Sagittarius", "situationship"],
+  ["Virgo + Capricorn", "marriage"],
+  ["Libra + Aquarius", "situationship"],
+  ["Scorpio + Pisces", "marriage"],
+  ["Sagittarius + Leo", "marriage"],
+  ["Capricorn + Taurus", "marriage"],
+  ["Aquarius + Gemini", "situationship"],
+  ["Pisces + Cancer", "marriage"]
+ ]
+}
