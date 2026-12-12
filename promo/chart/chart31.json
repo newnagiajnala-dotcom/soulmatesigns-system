@@ -1,0 +1,59 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR BIRTH MONTH\n+ HIS BIRTH MONTH",
+ "sub": "part 3 · marriage, situationship or run?",
+ "footer": "tag your person",
+ "trigger": "MONTH3",
+ "rows": [
+  [
+   "Jan + Mar",
+   "marriage"
+  ],
+  [
+   "Feb + Aug",
+   "situationship"
+  ],
+  [
+   "Mar + May",
+   "marriage"
+  ],
+  [
+   "Apr + Jun",
+   "run"
+  ],
+  [
+   "May + Nov",
+   "marriage"
+  ],
+  [
+   "Jun + Dec",
+   "situationship"
+  ],
+  [
+   "Jul + Jan",
+   "marriage"
+  ],
+  [
+   "Aug + Oct",
+   "marriage"
+  ],
+  [
+   "Sep + Nov",
+   "situationship"
+  ],
+  [
+   "Oct + Jun",
+   "marriage"
+  ],
+  [
+   "Nov + Feb",
+   "run"
+  ],
+  [
+   "Dec + Oct",
+   "marriage"
+  ]
+ ]
+}
