@@ -25,7 +25,7 @@ def frame(spec):
         d.text((W / 2, 150 + line_i * (s + 6)), line, font=f(s), fill=ink, anchor="mm")
     d.text((W / 2, 150 + len(spec["hook"].split("\n")) * (hs + 6) + 10), spec["sub"], font=f(64), fill=red, anchor="mm")
     if spec.get("layout") == "list":  # one column for longer answers ("at a wedding")
-        rows = spec["rows"]; top = 470; bottom = 1700; rh = (bottom - top) / len(rows)
+        rows = spec["rows"]; top, bottom = (600, 1580) if spec.get("banner", True) else (470, 1700); rh = (bottom - top) / len(rows)
         sx = spec.get("split", 480); lw = sx - 150; rw = W - sx - 110  # heart x; widths of the two columns
         sz = int(min(rh * .72, 96))  # ONE size for every row (19 Nov: mixed sizes looked broken)
         while any(f(sz).getlength(a) > lw or f(sz).getlength(b) > rw for a, b in rows) and sz > 36: sz -= 4
@@ -33,9 +33,9 @@ def frame(spec):
             y = top + i * rh + rh / 2
             d.text((sx - 50, y), a, font=f(sz), fill=ink, anchor="rm"); heart(d, sx, y - 6, min(rh * .18, 24), red)
             d.text((sx + 50, y), b, font=f(sz), fill=red, anchor="lm")
-        d.text((W / 2, 1790), spec["footer"], font=f(66), fill=ink, anchor="mm")
+        footer(d, spec, ink, red)
         return im
-    rows = spec["rows"]; n = (len(rows) + 1) // 2; top = 470; bottom = 1700; rh = (bottom - top) / n
+    rows = spec["rows"]; n = (len(rows) + 1) // 2; top, bottom = (600, 1580) if spec.get("banner", True) else (470, 1700); rh = (bottom - top) / n
     for i, (a, b) in enumerate(rows):
         col, r = divmod(i, n); cx = 290 if col == 0 else 790; y = top + r * rh + rh / 2
         sz = int(rh * .78)
@@ -45,8 +45,18 @@ def frame(spec):
         heart(d, cx - 10, y - 6, hr, red)
         d.text((cx + 90 + (len(b) > 1) * 30, y), b, font=f(sz), fill=red, anchor="mm")
     d.line([(W / 2, top + 10), (W / 2, bottom - 10)], fill=ink, width=3)
-    d.text((W / 2, 1790), spec["footer"], font=f(66), fill=ink, anchor="mm")
+    footer(d, spec, ink, red)
     return im
+def footer(d, spec, ink, red):
+    """16 Dec: 0.04% comment rate - viewers left before the end card, so the ask sits ON the chart the whole time."""
+    if not spec.get("banner", True):
+        d.text((W / 2, 1790), spec["footer"], font=f(66), fill=ink, anchor="mm"); return
+    t = spec.get("banner_text", "Comment FACE to see your soulmate's face")
+    # top band, under the hook: the bottom ~350px is hidden by the reel caption/username overlay
+    d.rounded_rectangle([60, 445, W - 60, 555], 40, fill=red)
+    s = 74
+    while f(s).getlength(t) > W - 200: s -= 4
+    d.text((W / 2, 500), t, font=f(s), fill=(255, 255, 255), anchor="mm")
 def card(base, spec, lines, big=None):
     """Dim the chart and put a centred card on top (intro question / end CTA)."""
     bg, ink, red = THEMES[spec.get("theme", "cream")]
@@ -71,14 +81,14 @@ def main(sp, out):
     spec = json.load(open(sp)); im = frame(spec); png = out + ".png"; im.save(png)
     dur = spec.get("dur", 8)
     intro = spec.get("intro", ["Who's the first person", "that came to your mind?"])
-    trig = spec.get("trigger", "SKETCH")
-    end = spec.get("end", ["Want to see your", "soulmate's face?", "Comment", "and we'll message you the link"])
+    trig = spec.get("trigger", "FACE")
+    end = spec.get("end", ["Want to see your", "soulmate's face?", "Comment", "and we'll send it to you"])
     if spec.get("cards", True):
         tmp = out + "_parts"; os.makedirs(tmp, exist_ok=True)
         parts = "abc" if spec.get("intro_card", False) else "bc"  # 15 Nov: winners open straight on the chart
         card(im, spec, intro).save(f"{tmp}/a.png"); card(im, spec, end, big=(3, trig)).save(f"{tmp}/c.png")
         if "a" in parts: seg(f"{tmp}/a.png", 2.0, f"{tmp}/a.mp4", 0.0004)
-        seg(png, dur, f"{tmp}/b.mp4", 0.0009); seg(f"{tmp}/c.png", 3.0, f"{tmp}/c.mp4", 0.0004)
+        seg(png, dur, f"{tmp}/b.mp4", 0.0009); seg(f"{tmp}/c.png", spec.get("end_dur", 2.0), f"{tmp}/c.mp4", 0.0004)
         open(f"{tmp}/l.txt", "w").write("".join(f"file '{os.path.abspath(tmp)}/{x}.mp4'\n" for x in parts))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/l.txt", "-c", "copy", out], check=True)
         import shutil; shutil.rmtree(tmp)
