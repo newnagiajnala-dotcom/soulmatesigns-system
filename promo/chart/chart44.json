@@ -1,0 +1,59 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR BIRTH MONTH\n+ HIS BIRTH MONTH",
+ "sub": "part 7 · find yours, then see his FACE",
+ "footer": "tag your person",
+ "trigger": "FACE",
+ "rows": [
+  [
+   "Jan + May",
+   "marriage"
+  ],
+  [
+   "Feb + Mar",
+   "soulmates"
+  ],
+  [
+   "Mar + Dec",
+   "situationship"
+  ],
+  [
+   "Apr + Sep",
+   "marriage"
+  ],
+  [
+   "May + Dec",
+   "run"
+  ],
+  [
+   "Jun + Sep",
+   "marriage"
+  ],
+  [
+   "Jul + Jun",
+   "soulmates"
+  ],
+  [
+   "Aug + May",
+   "situationship"
+  ],
+  [
+   "Sep + Aug",
+   "marriage"
+  ],
+  [
+   "Oct + May",
+   "marriage"
+  ],
+  [
+   "Nov + Aug",
+   "soulmates"
+  ],
+  [
+   "Dec + May",
+   "situationship"
+  ]
+ ]
+}
