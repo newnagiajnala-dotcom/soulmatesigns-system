@@ -1,0 +1,59 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR INITIAL\n+ THEIR INITIAL",
+ "sub": "part 9 \u00b7 find yours, then see their FACE",
+ "footer": "tag your person",
+ "trigger": "FACE",
+ "rows": [
+  [
+   "A + T",
+   "married"
+  ],
+  [
+   "B + E",
+   "soulmates"
+  ],
+  [
+   "C + G",
+   "true love"
+  ],
+  [
+   "D + L",
+   "meant to be"
+  ],
+  [
+   "E + B",
+   "slow burn"
+  ],
+  [
+   "J + C",
+   "besties"
+  ],
+  [
+   "K + G",
+   "crush forever"
+  ],
+  [
+   "L + N",
+   "married"
+  ],
+  [
+   "M + B",
+   "soulmates"
+  ],
+  [
+   "N + K",
+   "true love"
+  ],
+  [
+   "R + G",
+   "meant to be"
+  ],
+  [
+   "S + B",
+   "slow burn"
+  ]
+ ]
+}
