@@ -351,3 +351,5 @@
 2026-12-21T13:43:17-05:00 story: IG story 18123231778814400 + FB Page story 1109668522091402 (333, 'your sign for tonight'). No API pause. Env: Poppins fonts missing -> fetched from google/fonts. IG followers=15, FB Page followers=156; IG account views (day 20 Dec ET) = 320, reach 255.
 2026-12-22T07:41:47-05:00 tools: higgsfield=not-checked balance=- run=carousel
 2026-12-22T07:41:47-05:00 carousel: carousel off (owner 8 Dec) — nothing posted on IG or FB. IG followers=15, FB Page followers=156; IG account views (day 21 Dec ET) = 267, reach 226.
+2026-12-22T09:41:52-05:00 tools: higgsfield=not-checked balance=- run=reel
+2026-12-22T09:41:52-05:00 reel: IG reel → VPS browser (no API post). No API pause. IG followers=15, FB Page followers=156; IG account views (day 21 Dec ET) = 267, reach 226.
