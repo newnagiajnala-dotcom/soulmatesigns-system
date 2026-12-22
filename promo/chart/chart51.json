@@ -1,0 +1,60 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "split": 620,
+ "hook": "YOUR SIGN\n+ HIS SIGN",
+ "sub": "part 11 \u00b7 find yours, then see his FACE",
+ "footer": "tag your person",
+ "trigger": "FACE",
+ "rows": [
+  [
+   "Aries + Pisces",
+   "marriage"
+  ],
+  [
+   "Taurus + Libra",
+   "soulmates"
+  ],
+  [
+   "Gemini + Taurus",
+   "true love"
+  ],
+  [
+   "Cancer + Aries",
+   "meant to be"
+  ],
+  [
+   "Leo + Leo",
+   "slow burn"
+  ],
+  [
+   "Virgo + Aquarius",
+   "marriage"
+  ],
+  [
+   "Libra + Libra",
+   "soulmates"
+  ],
+  [
+   "Scorpio + Aquarius",
+   "true love"
+  ],
+  [
+   "Sagittarius + Sagittarius",
+   "meant to be"
+  ],
+  [
+   "Capricorn + Gemini",
+   "slow burn"
+  ],
+  [
+   "Aquarius + Cancer",
+   "marriage"
+  ],
+  [
+   "Pisces + Sagittarius",
+   "soulmates"
+  ]
+ ]
+}
