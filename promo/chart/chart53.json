@@ -1,0 +1,59 @@
+{
+ "layout": "list",
+ "theme": "blush",
+ "dur": 9,
+ "hook": "YOUR BIRTH MONTH\n+ HIS BIRTH MONTH",
+ "sub": "part 10 \u00b7 find yours, then see his FACE",
+ "footer": "tag your person",
+ "trigger": "FACE",
+ "rows": [
+  [
+   "Jan + Jan",
+   "married"
+  ],
+  [
+   "Feb + Jan",
+   "soulmates"
+  ],
+  [
+   "Mar + Oct",
+   "true love"
+  ],
+  [
+   "Apr + Apr",
+   "meant to be"
+  ],
+  [
+   "May + Feb",
+   "slow burn"
+  ],
+  [
+   "Jun + Nov",
+   "married"
+  ],
+  [
+   "Jul + Feb",
+   "soulmates"
+  ],
+  [
+   "Aug + Jan",
+   "true love"
+  ],
+  [
+   "Sep + Oct",
+   "meant to be"
+  ],
+  [
+   "Oct + Apr",
+   "slow burn"
+  ],
+  [
+   "Nov + Apr",
+   "married"
+  ],
+  [
+   "Dec + Nov",
+   "soulmates"
+  ]
+ ]
+}
